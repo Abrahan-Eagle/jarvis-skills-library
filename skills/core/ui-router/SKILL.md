@@ -1,12 +1,12 @@
 ---
 name: ui-router
 description: >
-  Orquesta precedencia UI/UX: skill dominio del producto, ui-ux-pro-max, responsive-design.
-  Trigger: diseño UI, landing, dashboard, a11y, paleta, layout, revisión visual.
+  Orquesta precedencia UI/UX: skill dominio del producto, ios-design-ops (si el brief pide aspecto iPhone), ui-ux-pro-max, responsive-design.
+  Trigger: diseño UI, landing, dashboard, a11y, paleta, layout, revisión visual, estilo iPhone.
 license: UNLICENSED
 metadata:
   author: JARVIS Global
-  version: "1.0"
+  version: "1.1"
   scope: [global]
   category: core
   auto_invoke:
@@ -14,12 +14,14 @@ metadata:
     - "Revisar accesibilidad o layout"
     - "Landing page o dashboard"
     - "Paleta de colores o tipografía"
-  triggers: ui, ux, design, landing, dashboard, a11y, layout, paleta
+    - "Estilo iPhone o UI nativa iOS"
+  triggers: ui, ux, design, landing, dashboard, a11y, layout, paleta, iPhone, iOS HIG
   related-skills:
     - jarvis-core
     - open-design-router
     - stitch-router
     - ai-media-landing-ops
+    - ios-design-ops
     - ui-ux-pro-max
     - responsive-design
     - sdd-router
@@ -61,8 +63,11 @@ test -f .agents/skills/ui-ux-pro-max/ZONIX.md && echo HAS_ZONIX_OVERLAY_AGENTS
 1. Brand canon del producto (doc + tokens en código)
 2. Skill dominio (`{producto}-ui-design` / `zonix-web-design`)
 3. Overlay opcional (`ZONIX.md`, `CORRALX.md`, `OVERLAY.md`)
-4. **ui-ux-pro-max** — patrones, BM25, checklist (no override tokens)
-5. **responsive-design** — breakpoints, fluid layout (opcional según tarea)
+4. **ios-design-ops** — solo si el brief pide aspecto iPhone / HIG (chrome, modales, motion, revisión HIG, tokens)
+5. **ui-ux-pro-max** — patrones, BM25, checklist (no override tokens)
+6. **responsive-design** — breakpoints, fluid layout (opcional según tarea)
+
+Esta lista decide **quién gana** si dos fuentes chocan; la tabla de abajo es el **orden de lectura** (por eso el overlay se lee primero, aunque no pisa la marca ni el dominio).
 
 **Regla:** Paletas del CSV son ideas; implementar con tokens del producto (`AppColors`, tema M3, `zonix.css`).
 
@@ -71,8 +76,10 @@ test -f .agents/skills/ui-ux-pro-max/ZONIX.md && echo HAS_ZONIX_OVERLAY_AGENTS
 | Escenario | Cadena |
 |-----------|--------|
 | Flutter pantalla/componente | overlay → `{producto}-ui-design` → `ui-ux-pro-max` (`--stack flutter`) → `responsive-design` (opc.) |
+| Flutter con aspecto iPhone / HIG | overlay → `{producto}-ui-design` → `ios-design-ops` → `ui-ux-pro-max` → `responsive-design` (opc.) |
 | Blade/CSS landing (Zonix) | overlay → `zonix-web-design` + BRAND → `ui-ux-pro-max` (`--stack html-tailwind` o `nextjs`) |
 | Revisión pre-entrega | `ui-ux-pro-max` (checklist prioridad 1–10) + skill dominio |
+| Auditar pantalla estilo iPhone / HIG | `ios-design-ops` (Modo revisión) + skill dominio → `ui-ux-pro-max` (checklist pre-entrega) |
 | Solo responsive/breakpoints | `responsive-design` primero; `ui-ux-pro-max` si hay dudas de layout global |
 | Feature con Spec Kit + UI | `sdd-router` → specs → implement; al tocar UI, aplicar esta cadena |
 | Artefacto standalone (carrusel, deck, email, prototipo HTML) | `open-design-router` → `open-design` (no código en repo) |

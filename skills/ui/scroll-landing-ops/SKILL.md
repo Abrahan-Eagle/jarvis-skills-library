@@ -4,7 +4,7 @@ description: "Proceso para landings con scroll narrativo: brief, design.md, hero
 license: UNLICENSED
 metadata:
   author: JARVIS Global
-  version: "1.0"
+  version: "1.1"
   scope: [global]
   category: ui
   auto_invoke:
@@ -18,6 +18,7 @@ metadata:
     - webapp-testing
     - human-in-the-loop-ops
     - verification-before-completion
+    - ios-design-ops
 allowed-tools: [Read, Edit, Write, Glob, Grep]
 ---
 
@@ -84,7 +85,7 @@ Antes de HTML/CSS/JS, escribir `design.md` en el proyecto de la landing. El arch
 
 - **Hex con rol** — cada color tiene trabajo (fondo, superficie, texto, acento, aviso). Nada de hex sueltos.
 - **Máximo dos familias tipográficas** — una para display, una para cuerpo. Si una basta, una.
-- **Reglas duras** — lo que no se puede romper (márgenes, contraste, un CTA primario, sin autoplay con sonido, respetar `prefers-reduced-motion`).
+- **Reglas duras** — lo que no se puede romper (márgenes, contraste, un CTA primario, sin autoplay con sonido, respetar `prefers-reduced-motion`). Si la landing pide estética Apple (sheets, inercia, glass): motion interrumpible, rubber-band y `prefers-reduced-transparency` con fallback opaco. La traducción web (Pointer Events, springs, media queries) está en `ios-design-ops` › Motion fluido.
 - **Móvil** — qué se simplifica a 390 px: menos capas, copy más corto, gesto de firma reducido, no depender del hover.
 - **Lista de assets** — por cada archivo: nombre, JPG o PNG transparente, orientación (horizontal/vertical/cuadrado) y **sección** donde vive.
 

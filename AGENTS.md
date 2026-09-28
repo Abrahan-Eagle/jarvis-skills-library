@@ -60,6 +60,7 @@ Ver skill `jarvis-core` (`skills/core/jarvis-core/SKILL.md`) — cadena JARVIS y
 | Implementar Spec Kit | `speckit-implement` (solo OK usuario) + dominio producto |
 | Tasks → GitHub Issues | `speckit-taskstoissues` (opcional, OK usuario + remote GitHub) |
 | Diseñar UI/UX (código en repo) | `ui-router` + dominio + `ui-ux-pro-max` |
+| Estilo iPhone / que se vea nativo en iOS / auditar pantalla HIG / DESIGN.md iOS | `ui-router` → `ios-design-ops` ([IOS_DESIGN_INTEGRATION.md](docs/IOS_DESIGN_INTEGRATION.md)) |
 | Prototipo web Google Stitch (MCP) | `stitch-router` → `npx skills add` upstream |
 | Carrusel, deck, email HTML (standalone) | `open-design-router`, `open-design` |
 | Tríptico / díptico / folleto / brochure impreso con IA (each::sense, API de pago) | `eachlabs-router` → `brochure-design-generation`; sin `EACHLABS_API_KEY` → `open-design-router` |
@@ -114,4 +115,4 @@ Ver también skill `jarvis-skills-maintainer` (secciones clawvis, CorralX y Zoni
 
 ---
 
-**Última actualización:** 2026-09-25
+**Última actualización:** 2026-09-28

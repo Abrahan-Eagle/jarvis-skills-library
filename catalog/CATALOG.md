@@ -1,8 +1,8 @@
 # Catálogo de skills globales
 
-> Generado por `scripts/sync-catalog.py` — 2026-09-25
+> Generado por `scripts/sync-catalog.py` — 2026-09-28
 
-Total: **122** skills
+Total: **123** skills
 
 ## Resumen por categoría
 
@@ -12,7 +12,7 @@ Total: **122** skills
 | `core` | 20 |
 | `engineering` | 9 |
 | `git` | 6 |
-| `mobile` | 4 |
+| `mobile` | 5 |
 | `non-code` | 9 |
 | `ops` | 32 |
 | `planning` | 11 |
@@ -55,7 +55,7 @@ Total: **122** skills
 | `sdd-x-index` | Mapa Spec-Driven X (SD-X): elige skills JARVIS por tipo de artefacto (dev, diseño, docs, test, validate). | [skills/core/sdd-x-index/SKILL.md](skills/core/sdd-x-index/SKILL.md) |
 | `skill-loop-router` | Orquesta skill-loop (YAML loops impl-review) vs jarvis-core, speckit, learning-loop. | [skills/core/skill-loop-router/SKILL.md](skills/core/skill-loop-router/SKILL.md) |
 | `task-pipeline-ops` | Pipeline multi-paso proyecto activo: Plan → Spec → Exec → Verify → Fix (máx. 3). | [skills/core/task-pipeline-ops/SKILL.md](skills/core/task-pipeline-ops/SKILL.md) |
-| `ui-router` | Orquesta precedencia UI/UX: skill dominio del producto, ui-ux-pro-max, responsive-design. | [skills/core/ui-router/SKILL.md](skills/core/ui-router/SKILL.md) |
+| `ui-router` | Orquesta precedencia UI/UX: skill dominio del producto, ios-design-ops (si el brief pide aspecto iPhone), ui-ux-pro-max,… | [skills/core/ui-router/SKILL.md](skills/core/ui-router/SKILL.md) |
 
 ## engineering
 
@@ -88,6 +88,7 @@ Total: **122** skills
 |-------|-------------|------|
 | `flutter-animations` | Comprehensive guide for implementing animations in Flutter. Use when adding motion and visual effects to Flutter apps: i… | [skills/mobile/flutter-animations/SKILL.md](skills/mobile/flutter-animations/SKILL.md) |
 | `flutter-expert` | Flutter advanced patterns, widgets, lifecycle, state management, performance. | [skills/mobile/flutter-expert/SKILL.md](skills/mobile/flutter-expert/SKILL.md) |
+| `ios-design-ops` | Proceso para UI con aspecto nativo iPhone: chrome, revisión HIG, presentación modal, patrones, Liquid Glass (si el brief… | [skills/mobile/ios-design-ops/SKILL.md](skills/mobile/ios-design-ops/SKILL.md) |
 | `mobile-developer` | Mobile development patterns, platform-specific code, deep linking, push notifications. | [skills/mobile/mobile-developer/SKILL.md](skills/mobile/mobile-developer/SKILL.md) |
 | `responsive-design` | Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint str… | [skills/mobile/responsive-design/SKILL.md](skills/mobile/responsive-design/SKILL.md) |
 

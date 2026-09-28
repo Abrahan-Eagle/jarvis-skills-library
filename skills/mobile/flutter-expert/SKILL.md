@@ -15,3 +15,5 @@ allowed-tools: [Read, Edit, Write, Glob, Grep, Bash]
 # Flutter Expert
 
 Advanced Flutter development patterns and best practices.
+
+Para apariencia nativa iPhone / HIG (chrome, modales, motion, revisión HIG, tokens), invocar `ios-design-ops` vía `ui-router`; esta skill cubre widgets, lifecycle y performance Flutter.

@@ -1,6 +1,6 @@
 # Auto-invoke global
 
-> Generado por `scripts/sync-catalog.py` — 2026-09-25
+> Generado por `scripts/sync-catalog.py` — 2026-09-28
 
 > Multi-skill: orden = precedencia `jarvis-core` cuando aplica; resto alfabético.
 > Skills con `metadata.status: deprecated` se omiten de esta tabla (siguen en CATALOG).
@@ -62,6 +62,7 @@
 | Cualquier tarea no trivial | `jarvis-experts`, `fan-out-synthesize-ops` |
 | Cómo ganamos frente a rivales | `founder-competitive-positioning` |
 | DESIGN.md desde proyecto Stitch | `stitch-router` |
+| DESIGN.md o tokens iOS a Flutter | `ios-design-ops` |
 | Decidir flujo planificación | `sdd-router` |
 | Decidir loop vs prompt simple | `agent-loop-engineering` |
 | Decisión alta stakes antes de commit | `agent-skills-router` |
@@ -92,6 +93,7 @@
 | Establecer principios SDD en proyecto | `speckit-constitution` |
 | Estado general del producto | `strategic-briefing-ops` |
 | Estandarizar prácticas de review | `code-review-playbook` |
+| Estilo iPhone o UI nativa iOS | `ios-design-ops`, `ui-router` |
 | Evaluar entregable con LLM-as-judge antes de aprobación humana | `llm-as-judge-ops` |
 | Evitar PR monolítico desde SDD tasks | `work-unit-commits-ops` |
 | Explorar codebase | `fan-out-synthesize-ops` |
@@ -105,6 +107,7 @@
 | Generar pantalla con Stitch MCP | `stitch-router` |
 | Governance standalone fuera de misión | `kitty-governance` |
 | Guardar decisión o bugfix en Engram | `engram-memory-protocol` |
+| HIG / Dynamic Island / tab bar iOS | `ios-design-ops` |
 | HITL HOTL umbrales de confianza | `human-in-the-loop-ops` |
 | Hacer git push o merge | `git-guardrails-ops` |
 | Hero section con personaje animado en loop | `ai-media-landing-ops` |
@@ -137,6 +140,7 @@
 | Modo research | `context-packs-ops` |
 | Modo review | `context-packs-ops` |
 | Monitoreo adaptativo con respuesta escalonada | `kalman-anomaly-defense` |
+| Motion fluido Apple / sheets con inercia | `ios-design-ops` |
 | Naming de branch y checklist pre-PR | `branch-pr-ops` |
 | Nueva feature de producto | `sdd-router` |
 | Nueva feature de producto con Spec Kit | `speckit-specify` |
@@ -179,6 +183,7 @@
 | Respuesta de maintainer o mensaje async al equipo | `comment-writer-ops` |
 | Resumen ejecutivo para el founder | `strategic-briefing-ops` |
 | Retomar proyecto | `session-startup-ops` |
+| Review o auditoría de pantalla estilo iPhone | `ios-design-ops` |
 | Revisar SAFE o cap table | `founder-cap-table-checklist` |
 | Revisar accesibilidad o layout | `ui-router`, `ui-ux-pro-max` |
 | Revisar modelo financiero | `founder-financial-review` |

@@ -1,6 +1,6 @@
 # Grafo de skills relacionadas
 
-> Generado por `scripts/skills-graph.py` — 2026-09-25
+> Generado por `scripts/skills-graph.py` — 2026-09-28
 
 ```mermaid
 flowchart LR
@@ -273,6 +273,14 @@ flowchart LR
   human_in_the_loop_ops["human-in-the-loop-ops"] --> parallel_judge_ops["parallel-judge-ops"]
   human_in_the_loop_ops["human-in-the-loop-ops"] --> skill_loop_router["skill-loop-router"]
   human_in_the_loop_ops["human-in-the-loop-ops"] --> verification_before_completion["verification-before-completion"]
+  ios_design_ops["ios-design-ops"] --> flutter_animations["flutter-animations"]
+  ios_design_ops["ios-design-ops"] --> flutter_expert["flutter-expert"]
+  ios_design_ops["ios-design-ops"] --> mobile_developer["mobile-developer"]
+  ios_design_ops["ios-design-ops"] --> responsive_design["responsive-design"]
+  ios_design_ops["ios-design-ops"] --> scroll_landing_ops["scroll-landing-ops"]
+  ios_design_ops["ios-design-ops"] --> stitch_router["stitch-router"]
+  ios_design_ops["ios-design-ops"] --> ui_router["ui-router"]
+  ios_design_ops["ios-design-ops"] --> ui_ux_pro_max["ui-ux-pro-max"]
   jarvis_core["jarvis-core"] --> agent_skills_router["agent-skills-router"]
   jarvis_core["jarvis-core"] --> ai_media_landing_ops["ai-media-landing-ops"]
   jarvis_core["jarvis-core"] --> brainstorming_ops["brainstorming-ops"]
@@ -428,6 +436,7 @@ flowchart LR
   scenario_router["scenario-router"] --> strategic_briefing_ops["strategic-briefing-ops"]
   scroll_landing_ops["scroll-landing-ops"] --> ai_media_landing_ops["ai-media-landing-ops"]
   scroll_landing_ops["scroll-landing-ops"] --> human_in_the_loop_ops["human-in-the-loop-ops"]
+  scroll_landing_ops["scroll-landing-ops"] --> ios_design_ops["ios-design-ops"]
   scroll_landing_ops["scroll-landing-ops"] --> ui_ux_pro_max["ui-ux-pro-max"]
   scroll_landing_ops["scroll-landing-ops"] --> verification_before_completion["verification-before-completion"]
   scroll_landing_ops["scroll-landing-ops"] --> webapp_testing["webapp-testing"]
@@ -531,6 +540,7 @@ flowchart LR
   test_driven_development["test-driven-development"] --> systematic_debugging["systematic-debugging"]
   test_driven_development["test-driven-development"] --> verification_before_completion["verification-before-completion"]
   ui_router["ui-router"] --> ai_media_landing_ops["ai-media-landing-ops"]
+  ui_router["ui-router"] --> ios_design_ops["ios-design-ops"]
   ui_router["ui-router"] --> jarvis_core["jarvis-core"]
   ui_router["ui-router"] --> open_design_router["open-design-router"]
   ui_router["ui-router"] --> responsive_design["responsive-design"]
@@ -555,4 +565,4 @@ flowchart LR
   zoom_out["zoom-out"] --> software_architecture["software-architecture"]
 ```
 
-Nodos conocidos: 122. Aristas (solo a skills en catálogo): 549.
+Nodos conocidos: 123. Aristas (solo a skills en catálogo): 559.

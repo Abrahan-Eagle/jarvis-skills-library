@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-09-25",
+  "generated": "2026-09-28",
   "skills": {
     "api-design-principles": {
       "source": "jarvis-skills-library",
@@ -161,7 +161,7 @@
     "ui-router": {
       "source": "jarvis-skills-library",
       "sourceType": "local",
-      "computedHash": "61174ae0f468182c0d30042d6a50f84ea861b60ff95f074035cecbb5beedd679",
+      "computedHash": "5d2f56c2b24cc37623545a48bc1114440474269a435328f0f4a4fc16a84df472",
       "path": "skills/core/ui-router/SKILL.md"
     },
     "agent-loop-engineering": {
@@ -268,8 +268,14 @@
     "flutter-expert": {
       "source": "jarvis-skills-library",
       "sourceType": "local",
-      "computedHash": "28e8ec8e26974bc83356f36ea30e3bf9fbab24a7aa93b5117d55966b96ce6f3c",
+      "computedHash": "a53a52ee5f4ae0700eabd8e3595fd4a4f64c445df45408853b414b6e296e9037",
       "path": "skills/mobile/flutter-expert/SKILL.md"
+    },
+    "ios-design-ops": {
+      "source": "jarvis-skills-library",
+      "sourceType": "local",
+      "computedHash": "f4a67a5ab205e038f3f30a1f6d7efdbc9ca5568ebce78c53a8c33e134eb0863a",
+      "path": "skills/mobile/ios-design-ops/SKILL.md"
     },
     "mobile-developer": {
       "source": "jarvis-skills-library",
@@ -759,7 +765,7 @@
     "scroll-landing-ops": {
       "source": "jarvis-skills-library",
       "sourceType": "local",
-      "computedHash": "a36c9aeb64e791fc6a91579cde9f26a3cff4789afa318c5e403fcb7c7dbca84a",
+      "computedHash": "39aa179a30a4302525c746d74ec734c1cab4e25ed986ebea346cb8e542cb340f",
       "path": "skills/ui/scroll-landing-ops/SKILL.md"
     },
     "stitch-router": {
