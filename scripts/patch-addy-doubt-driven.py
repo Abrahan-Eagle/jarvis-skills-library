@@ -15,7 +15,7 @@ OVERLAY_MARKER = "## JARVIS / Cursor (mandatory)"
 JARVIS_OVERLAY = """
 ## JARVIS / Cursor (mandatory)
 
-- **Router:** `agent-skills-router`. Doc: [docs/AGENT_SKILLS_ADDY_INTEGRATION.md](../../docs/AGENT_SKILLS_ADDY_INTEGRATION.md)
+- **Router:** `agent-skills-router`. Doc: [docs/AGENT_SKILLS_ADDY_INTEGRATION.md](../../../docs/AGENT_SKILLS_ADDY_INTEGRATION.md)
 - **Precedencia:** `jarvis-core` > esta skill. Complementa `code-review-playbook` (post-hoc) y TDD RED (doubt para claims conductuales).
 - **Step 3 DOUBT (Cursor):** invocar **Task** desde la sesión principal con `readonly: true` y `subagent_type: code-reviewer` (o `generalPurpose`). Pegar el prompt adversarial verbatim. **No** anidar Task desde un subagent — si estás dentro de un subagent, escalar al usuario o sesión principal.
 - **Personas upstream `agents/`:** en Cursor usar subagents: `code-reviewer`, `security-reviewer`, `test-runner` según dominio — no cargar `agents/*.md` del pack como globales.
@@ -74,10 +74,6 @@ BODY_REPLACEMENTS: list[tuple[str, str]] = [
         "In Cursor, use Task with `readonly: true` and `subagent_type: code-reviewer` (or domain table in JARVIS overlay above). Do not use nested Task from inside a subagent.",
     ),
     (
-        "**`/review`**. `/review` is a final gate.",
-        "**`code-review-playbook`**. Post-hoc PR review is a final gate.",
-    ),
-    (
         "By PR time it's too late.",
         "By PR time it's too late (use `code-review-playbook` at merge gate).",
     ),
@@ -89,7 +85,31 @@ BODY_REPLACEMENTS: list[tuple[str, str]] = [
         "**Repo orchestration rules** (`references/orchestration-patterns.md`): this skill orchestrates from the main session. A persona calling another persona is anti-pattern B — see Loading Constraints above.",
         "**Orchestration (JARVIS):** main session only; subagents do not spawn subagents — see Loading Constraints and JARVIS overlay.",
     ),
+    (
+        'forbidden by `references/orchestration-patterns.md`',
+        'forbidden by `references/orchestration-patterns.upstream.md`',
+    ),
 ]
+
+# Insertions: (anchor that must appear once, text to insert immediately before it)
+JARVIS_INSERTIONS: list[tuple[str, str]] = [
+    (
+        "### Step 5: STOP — Bounded loop, not recursion",
+        (
+            "Antes de clasificar un hallazgo como ruido, formula al menos dos interpretaciones "
+            "plausibles del artefacto y refuta la versión más fuerte del hallazgo, no la más débil. "
+            'Una autoridad o "estudio" citado sin artefacto verificable cuenta como supuesto no '
+            "declarado, no como evidencia.\n\n"
+        ),
+    ),
+]
+
+
+def apply_once(body: str, old: str, new: str) -> str:
+    n = body.count(old)
+    if n != 1:
+        raise SystemExit(f"Anclaje JARVIS ausente o repetido ({n}): {old[:80]!r}")
+    return body.replace(old, new)
 
 
 def strip_frontmatter(text: str) -> str:
@@ -106,7 +126,12 @@ def main() -> None:
 
     body = strip_frontmatter(UPSTREAM.read_text(encoding="utf-8"))
     for old, new in BODY_REPLACEMENTS:
-        body = body.replace(old, new)
+        body = apply_once(body, old, new)
+
+    for anchor, insert in JARVIS_INSERTIONS:
+        if insert.strip() in body:
+            continue  # already present (idempotent re-run)
+        body = apply_once(body, anchor, insert + anchor)
 
     if OVERLAY_MARKER not in body:
         body = JARVIS_OVERLAY.strip() + "\n\n" + body.lstrip()

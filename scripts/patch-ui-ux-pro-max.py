@@ -137,15 +137,74 @@ def strip_overlay(body: str) -> str:
     return body[:idx].rstrip() + "\n"
 
 
+# Replacements: (old, new) — each old must appear exactly once in the upstream body.
+JARVIS_BODY_REPLACEMENTS: list[tuple[str, str]] = [
+    ("Contains 50+ styles", "Contains 67+ styles"),
+    (
+        "- **Stack**: React Native (this project's only tech stack)",
+        "- **Stack**: el del proyecto activo (Flutter en CorralX/Zonix; ver *Available Stacks* abajo)",
+    ),
+]
+
+# Insertions: (anchor that must appear once, text inserted immediately after the anchor line)
+JARVIS_BODY_INSERTIONS_AFTER: list[tuple[str, str]] = [
+    (
+        "- `reduced-motion` - Respect prefers-reduced-motion; reduce/disable animations when requested (Apple Reduced Motion API, MD)",
+        "- `no-flash` - Nada parpadea más de 3 veces por segundo; sin destellos de pantalla completa (WCAG 2.3.1)",
+    ),
+]
+
+# Insertions: (anchor heading, paragraph inserted immediately after the heading line)
+JARVIS_BODY_INSERTIONS_AFTER_HEADING: list[tuple[str, str]] = [
+    (
+        "### Available Stacks",
+        (
+            "El stack se toma del proyecto activo (no hay un único stack). Incluye `flutter`, "
+            "`react`, `nextjs`, `vue`, `html-tailwind`, `shadcn`, `react-native` y el resto en "
+            "`data/stacks/`."
+        ),
+    ),
+]
+
+
+def apply_once(body: str, old: str, new: str) -> str:
+    n = body.count(old)
+    if n != 1:
+        raise SystemExit(f"Anclaje JARVIS ausente o repetido ({n}): {old[:80]!r}")
+    return body.replace(old, new)
+
+
+def apply_jarvis_edits(body: str) -> str:
+    for old, new in JARVIS_BODY_REPLACEMENTS:
+        body = apply_once(body, old, new)
+
+    for anchor, insert in JARVIS_BODY_INSERTIONS_AFTER:
+        if insert in body:
+            continue
+        body = apply_once(body, anchor, anchor + "\n" + insert)
+
+    for heading, paragraph in JARVIS_BODY_INSERTIONS_AFTER_HEADING:
+        if paragraph in body:
+            continue
+        body = apply_once(body, heading, heading + "\n\n" + paragraph)
+    return body
+
+
+def render(upstream: str) -> str:
+    """Build the final SKILL.md text from an upstream SKILL.md string (no I/O)."""
+    m = FRONTMATTER_RE.match(upstream)
+    body = upstream[m.end() :].lstrip("\n") if m else upstream
+    body = fix_script_paths(body)
+    body = apply_jarvis_edits(body)
+    body = strip_overlay(body) + "\n\n" + JARVIS_OVERLAY.lstrip("\n")
+    return build_frontmatter() + body
+
+
 def patch_skill_md() -> None:
     if not UPSTREAM_MD.exists():
         raise SystemExit(f"Missing {UPSTREAM_MD} — run sync-ui-ux-pro-max.sh first")
     up = UPSTREAM_MD.read_text(encoding="utf-8")
-    m = FRONTMATTER_RE.match(up)
-    body = up[m.end():].lstrip("\n") if m else up
-    body = fix_script_paths(body)
-    body = strip_overlay(body) + "\n\n" + JARVIS_OVERLAY.lstrip("\n")
-    SKILL_MD.write_text(build_frontmatter() + body, encoding="utf-8")
+    SKILL_MD.write_text(render(up), encoding="utf-8")
     UPSTREAM_MD.unlink()
     print("Patched SKILL.md")
 
