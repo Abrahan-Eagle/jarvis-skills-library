@@ -171,6 +171,7 @@ Interpretación:
 | Acción | Referencia |
 |--------|------------|
 | Crear `AGENTS.md` mínimo | [`AGENTS.minimal.md`](../../../docs/templates/AGENTS.minimal.md) |
+| Crear regla auto-invoke `alwaysApply` | [`cursor-auto-invoke-rule.mdc`](../../../docs/templates/cursor-auto-invoke-rule.mdc) → `.cursor/rules/jarvis-auto-invoke.mdc` |
 | Crear manifest Paso C | [`global-sync-manifest.example`](../../../docs/templates/global-sync-manifest.example) |
 | Crear skill `{producto}-*` | `init_skill.py` en `.agents/skills/` |
 | Copiar manifest + scripts desde CorralX/clawvis | [CORRALX_INTEGRATION.md](../../../docs/CORRALX_INTEGRATION.md) |

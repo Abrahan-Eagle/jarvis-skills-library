@@ -67,6 +67,7 @@ Sin esto el agente **sí** tiene globales en la máquina, pero **no** precedenci
 
 - [ ] `AGENTS.md` en la raíz del repo
 - [ ] `.agents/skills/` con al menos una skill de dominio `{producto}-*` (cuando exista)
+- [ ] `.cursor/rules/jarvis-auto-invoke.mdc` (regla `alwaysApply: true`) — plantilla [templates/cursor-auto-invoke-rule.mdc](templates/cursor-auto-invoke-rule.mdc)
 - [ ] `docs/active_context.md` (opcional pero recomendado para memoria de sesión)
 - [ ] (Opcional Spec Kit) `specify init . --integration cursor-agent` — ver [SDD_SPECKIT_INTEGRATION.md](SDD_SPECKIT_INTEGRATION.md)
 
@@ -94,6 +95,7 @@ Copiar y adaptar desde un repo de referencia (CorralX Backend/Frontend, clawvis-
 | Artefacto | Función |
 |-----------|---------|
 | `.agents/skills/.global-sync-manifest` | Lista skills globales a espejar; tier `passthrough` o `overlay` |
+| `.cursor/rules/jarvis-auto-invoke.mdc` | Regla `alwaysApply: true` que enruta cada prompt por la tabla auto-invoke (auto-invoke siempre activo) |
 | `scripts/sync-global-skills-from-library.sh` | Sincroniza desde library (symlink o copia) |
 | `scripts/check-global-skills-sync.sh` | Falla si hay drift vs manifest |
 | `python3 .agents/skills/sync.sh` | Regenera tablas en `AGENTS.md` + `SKILL_INDEX.md` |
@@ -271,4 +273,5 @@ Invocar skill `project-bootstrap-ops` para un informe estructurado y plan accion
 | [CORRALX_INTEGRATION.md](CORRALX_INTEGRATION.md) | Patrón manifest CorralX |
 | [CLAWVIS_INTEGRATION.md](CLAWVIS_INTEGRATION.md) | Patrón OpenClaw |
 | [`docs/templates/AGENTS.minimal.md`](templates/AGENTS.minimal.md) | Plantilla AGENTS.md |
+| [`docs/templates/cursor-auto-invoke-rule.mdc`](templates/cursor-auto-invoke-rule.mdc) | Regla Cursor `alwaysApply` de auto-invoke |
 | [`docs/templates/global-sync-manifest.example`](templates/global-sync-manifest.example) | Plantilla manifest Paso C |

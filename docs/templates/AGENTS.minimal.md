@@ -9,6 +9,8 @@
 | Globales JARVIS | `~/.cursor/skills/` vía jarvis-skills-library — `bash scripts/install.sh --all` en la máquina |
 | Dominio | `.agents/skills/{producto}-*` |
 
+**Auto-invoke siempre activo:** `.cursor/rules/jarvis-auto-invoke.mdc` (`alwaysApply: true`) enruta cada prompt por la tabla de abajo. Plantilla: `jarvis-skills-library/docs/templates/cursor-auto-invoke-rule.mdc`.
+
 ## Panel de expertos
 
 Declarar `> Roles: <rol1> + <rol2>` en tareas no triviales. Ver skill global `jarvis-experts`.

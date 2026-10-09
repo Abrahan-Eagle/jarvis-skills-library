@@ -1,0 +1,28 @@
+---
+description: JARVIS auto-invoke — enrutar cada prompt por la tabla auto-invoke de AGENTS.md
+alwaysApply: true
+---
+
+# JARVIS — auto-invoke siempre activo
+
+Antes de actuar en cualquier tarea no trivial, enrutar el prompt por las skills JARVIS.
+
+## Ciclo obligatorio
+
+1. Consultar la tabla **Auto-invoke** de `AGENTS.md` (raíz del repo) y la precedencia de `jarvis-core`.
+2. Declarar en la primera línea: `> Roles: …` y `> Skills: … (local|global)`.
+3. `Read` de cada skill declarada ANTES de editar código o concluir.
+4. Tarea no trivial o multi-archivo -> `fan-out-synthesize-ops`.
+5. Requisitos ambiguos -> `deep-interview-ops`.
+6. Antes de decir "listo" -> `verification-before-completion`.
+7. Cierre de sesión -> `context-updater` + `documentar-avances`.
+
+## Rutas
+
+- Globales: `~/.cursor/skills/<name>/SKILL.md`
+- Dominio del producto: `.agents/skills/<name>/SKILL.md`
+
+## Regla de oro
+
+Si el prompt coincide con una fila de la tabla auto-invoke, esa skill **se invoca**, no se menciona.
+Ante duda entre dos skills, aplicar el orden de `jarvis-core`.
