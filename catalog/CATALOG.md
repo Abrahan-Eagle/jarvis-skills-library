@@ -1,8 +1,8 @@
 # Catálogo de skills globales
 
-> Generado por `scripts/sync-catalog.py` — 2026-09-28
+> Generado por `scripts/sync-catalog.py` — 2026-12-07
 
-Total: **123** skills
+Total: **129** skills
 
 ## Resumen por categoría
 
@@ -14,8 +14,8 @@ Total: **123** skills
 | `git` | 6 |
 | `mobile` | 5 |
 | `non-code` | 9 |
-| `ops` | 32 |
-| `planning` | 11 |
+| `ops` | 33 |
+| `planning` | 16 |
 | `review` | 6 |
 | `sdd` | 12 |
 | `ui` | 6 |
@@ -123,6 +123,7 @@ Total: **123** skills
 | `engram-memory-protocol` | Disciplina de memoria persistente con Engram MCP: mem_save, mem_search, mem_context, cierre de sesión y recuperación pos… | [skills/ops/engram-memory-protocol/SKILL.md](skills/ops/engram-memory-protocol/SKILL.md) |
 | `fan-out-synthesize-ops` | Orquestación por defecto JARVIS: Map-Reduce agentico / Fan-out-and-synthesize — N subagentes en paralelo recaudan contex… | [skills/ops/fan-out-synthesize-ops/SKILL.md](skills/ops/fan-out-synthesize-ops/SKILL.md) |
 | `finishing-a-development-branch` | Cerrar feature Flutter: analyze + test, opciones merge/PR. | [skills/ops/finishing-a-development-branch/SKILL.md](skills/ops/finishing-a-development-branch/SKILL.md) |
+| `firebase-auth-fcm-ops` | Firebase Phone Auth (OTP por SMS) + FCM (push) de extremo a extremo: diseño del flujo, configuración de consola, códigos… | [skills/ops/firebase-auth-fcm-ops/SKILL.md](skills/ops/firebase-auth-fcm-ops/SKILL.md) |
 | `flutter-otp-kyc-audit-ops` | Auditoría especializada de onboarding seguro Flutter: registro, login, OTP, sesión, KYC e identidad. Multiagente (A/B/C)… | [skills/ops/flutter-otp-kyc-audit-ops/SKILL.md](skills/ops/flutter-otp-kyc-audit-ops/SKILL.md) |
 | `git-guardrails-ops` | Protección git: bloquea push a main, advierte en dev, exige confirmación antes de comandos destructivos. | [skills/ops/git-guardrails-ops/SKILL.md](skills/ops/git-guardrails-ops/SKILL.md) |
 | `handoff` | Compactar la sesion actual en un documento de traspaso para continuar en otro agente o chat. Complementa session-learner… | [skills/ops/handoff/SKILL.md](skills/ops/handoff/SKILL.md) |
@@ -148,6 +149,7 @@ Total: **123** skills
 | Skill | Descripción | Ruta |
 |-------|-------------|------|
 | `cognitive-doc-design-ops` | Diseñar docs con baja carga cognitiva: lead with answer, progressive disclosure, checklists para review. | [skills/planning/cognitive-doc-design-ops/SKILL.md](skills/planning/cognitive-doc-design-ops/SKILL.md) |
+| `crowdfunding-campaign-ops` | Planifica campañas de financiamiento colaborativo de donación o recompensa: modalidad, plataforma, mensaje, historia y v… | [skills/planning/crowdfunding-campaign-ops/SKILL.md](skills/planning/crowdfunding-campaign-ops/SKILL.md) |
 | `executing-plans` | Ejecutar plan Flutter paso a paso. | [skills/planning/executing-plans/SKILL.md](skills/planning/executing-plans/SKILL.md) |
 | `founder-cap-table-checklist` | Lista de qué revisar en SAFE, notas y dilución antes de firmar. No calcula el porcentaje. | [skills/planning/founder-cap-table-checklist/SKILL.md](skills/planning/founder-cap-table-checklist/SKILL.md) |
 | `founder-competitive-positioning` | Mapa de rivales, ejes y seis fosos. | [skills/planning/founder-competitive-positioning/SKILL.md](skills/planning/founder-competitive-positioning/SKILL.md) |
@@ -156,6 +158,10 @@ Total: **123** skills
 | `founder-ic-sim` | Ensayo de comité de inversión: tres voces y 28 dimensiones. No contacta fondos. | [skills/planning/founder-ic-sim/SKILL.md](skills/planning/founder-ic-sim/SKILL.md) |
 | `founder-market-sizing` | Método TAM/SAM/SOM y 22 trampas. No inventa cifras. | [skills/planning/founder-market-sizing/SKILL.md](skills/planning/founder-market-sizing/SKILL.md) |
 | `founder-pitch-deck-builder` | Construye un pitch deck pre-seed/seed o un one-pager para ángeles: formato por audiencia, orden de 11 slides, slide de p… | [skills/planning/founder-pitch-deck-builder/SKILL.md](skills/planning/founder-pitch-deck-builder/SKILL.md) |
+| `funding-alliances-ops` | Arma el mapa de aliados que necesita una postulación o campaña: entidad presentadora si falta la persona jurídica exigid… | [skills/planning/funding-alliances-ops/SKILL.md](skills/planning/funding-alliances-ops/SKILL.md) |
+| `grant-application-ops` | Formula y revisa postulaciones a subvenciones de impacto y a capital semilla con la mirada del evaluador: bases, problem… | [skills/planning/grant-application-ops/SKILL.md](skills/planning/grant-application-ops/SKILL.md) |
+| `grant-calls-scout-ops` | Rutina para encontrar, filtrar y calendarizar convocatorias de fondos no reembolsables (subvenciones, capital semilla, c… | [skills/planning/grant-calls-scout-ops/SKILL.md](skills/planning/grant-calls-scout-ops/SKILL.md) |
+| `non-refundable-funds-ops` | Router de financiamiento no reembolsable: explica qué es, qué obligaciones trae y cómo se distingue de préstamo, inversi… | [skills/planning/non-refundable-funds-ops/SKILL.md](skills/planning/non-refundable-funds-ops/SKILL.md) |
 | `writing-plans` | Plan bite-sized Flutter antes de codificar. .agents/plans/implementation_plan.md | [skills/planning/writing-plans/SKILL.md](skills/planning/writing-plans/SKILL.md) |
 | `zoom-out` | Explicar código o un cambio en el contexto del sistema completo del proyecto activo (módulos, capas, flujos). Uso bajo d… | [skills/planning/zoom-out/SKILL.md](skills/planning/zoom-out/SKILL.md) |
 

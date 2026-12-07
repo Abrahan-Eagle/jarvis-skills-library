@@ -1,6 +1,6 @@
 # Auto-invoke global
 
-> Generado por `scripts/sync-catalog.py` — 2026-09-28
+> Generado por `scripts/sync-catalog.py` — 2026-12-07
 
 > Multi-skill: orden = precedencia `jarvis-core` cuando aplica; resto alfabético.
 > Skills con `metadata.status: deprecated` se omiten de esta tabla (siguen en CATALOG).
@@ -17,9 +17,11 @@
 | Analisis what-if sin implementar feature | `scenario-router` |
 | Análisis coherencia Spec Kit pre-implement | `speckit-analyze` |
 | Análisis de competencia del pitch | `founder-competitive-positioning` |
+| Armar calendario anual de convocatorias | `grant-calls-scout-ops` |
 | Auditar onboarding OTP KYC | `flutter-otp-kyc-audit-ops` |
 | Auditar open issues como maintainer | `backlog-triage-ops` |
 | Auditar skill antes de instalar | `claude-skills-router`, `skill-security-auditor` |
+| Auditoría Firebase OTP + FCM | `firebase-auth-fcm-ops` |
 | Auditoría Flutter OTP+KYC / onboarding seguro | `flutter-otp-kyc-audit-ops` |
 | Auditoría automática pre-gate con rúbrica y score | `llm-as-judge-ops` |
 | Auditoría módulo | `fan-out-synthesize-ops` |
@@ -27,7 +29,9 @@
 | Bootstrap skills en producto | `project-bootstrap-ops` |
 | Briefing estrategico semanal | `strategic-briefing-ops` |
 | Bugfix con Spec Kit | `speckit-lifecycle-router` |
+| Buscar aliados, entidad presentadora, beneficiarios o expertos para una postulación | `funding-alliances-ops` |
 | Buscar contexto previo mem_search mem_context | `engram-memory-protocol` |
+| Buscar o filtrar convocatorias de subvenciones, grants o capital semilla | `grant-calls-scout-ops` |
 | Cambio API CLI setup que afecta documentación | `docs-alignment-ops` |
 | Carrusel RRSS o post social | `open-design-router` |
 | Cerrar gaps post-implement Spec Kit | `speckit-converge` |
@@ -43,6 +47,7 @@
 | Compactar contexto | `strategic-compact-ops` |
 | Compactar o traspasar sesion | `strategic-compact-ops`, `handoff` |
 | Comparar escenarios base optimista pesimista | `scenario-analysis-ops` |
+| Comparar subvención vs préstamo vs inversión vs crowdfunding | `non-refundable-funds-ops` |
 | Condiciones de terminación bucle autónomo | `human-in-the-loop-ops` |
 | Configurar NotebookLM MCP en Cursor | `notebooklm-router` |
 | Configurar engram en Cursor | `engram-router` |
@@ -77,6 +82,7 @@
 | Diseñar UI o UX | `ui-router`, `ui-ux-pro-max` |
 | Diseñar detección anomalías tráfico | `kalman-anomaly-router` |
 | Diseñar loop de agente | `agent-loop-engineering` |
+| Diseñar recompensas o plan de rendición de cuentas a patrocinadores | `crowdfunding-campaign-ops` |
 | Dividir diff grande en slices reviewables | `chained-pr-ops` |
 | Dividir implementación en commits reviewables | `work-unit-commits-ops` |
 | Doc largo, denso o difícil de escanear | `cognitive-doc-design-ops` |
@@ -87,9 +93,11 @@
 | Ejecutar simulacion StrangeVerse | `strangeverse` |
 | Email marketing HTML | `open-design-router` |
 | Encontrar bug o test fallido | `systematic-debugging` |
+| Error 17010 / 17028 / 18002 / app-not-authorized / missing initial state | `firebase-auth-fcm-ops` |
 | Escaneo secretos SCA SAST | `cyber-neo-router` |
 | Escribir descripción de PR o notas para review | `cognitive-doc-design-ops` |
 | Escribir feedback de code review para humano | `comment-writer-ops` |
+| Escribir una carta de intención o propuesta espontánea a una fundación | `grant-application-ops` |
 | Establecer principios SDD en proyecto | `speckit-constitution` |
 | Estado general del producto | `strategic-briefing-ops` |
 | Estandarizar prácticas de review | `code-review-playbook` |
@@ -99,6 +107,9 @@
 | Explorar codebase | `fan-out-synthesize-ops` |
 | Exportar Stitch a React | `stitch-router` |
 | Flyer o poster con IA each::sense | `eachlabs-router` |
+| Fondos no reembolsables, subvención, capital semilla o crowdfunding (elegir instrumento y ruta) | `non-refundable-funds-ops` |
+| Formalizar una alianza para un proyecto financiado | `funding-alliances-ops` |
+| Formular, revisar o mejorar una postulación a subvención o capital semilla | `grant-application-ops` |
 | Gates humanos antes de acción irreversible | `human-in-the-loop-ops` |
 | Generar assets IA para una web | `ai-media-landing-ops` |
 | Generar assets visuales marketing | `open-design-router` |
@@ -116,6 +127,8 @@
 | Implementar feature Spec Kit con OK usuario | `speckit-implement` |
 | Implementar feature multi-archivo | `fan-out-synthesize-ops` |
 | Implementar feature o bugfix | `test-driven-development` |
+| Implementar o depurar Firebase Phone Auth / OTP por SMS | `firebase-auth-fcm-ops` |
+| Implementar o depurar push FCM (canales, topics, tokens) | `firebase-auth-fcm-ops` |
 | Iniciar módulo | `jarvis-core`, `brainstorming-ops`, `writing-plans`, `task-pipeline-ops` |
 | Iniciar sesión | `session-startup-ops` |
 | Init JARVIS | `project-bootstrap-ops` |
@@ -162,10 +175,12 @@
 | Pipeline Nano Banana + Veo + Claude Design + Claude Code | `ai-media-landing-ops` |
 | Plan técnico Spec Kit | `speckit-plan` |
 | Planificar desarrollo | `brainstorming-ops`, `writing-plans`, `jarvis-core` |
+| Planificar o revisar una campaña de crowdfunding de donación o recompensa | `crowdfunding-campaign-ops` |
 | Política rate limit ante spikes | `kalman-anomaly-defense`, `kalman-anomaly-router` |
 | Prediccion multi-agente con semilla PDF | `strangeverse` |
 | Prediccion multi-agente con semilla documentos | `scenario-router` |
 | Preparar commits antes de abrir PR | `work-unit-commits-ops` |
+| Presupuesto, indicadores o pitch/video para una convocatoria | `grant-application-ops` |
 | Prototipo landing sin codigo en repo | `open-design-router` |
 | Prototipo web en Stitch | `stitch-router` |
 | Que pasa si decision estrategica | `scenario-analysis-ops` |

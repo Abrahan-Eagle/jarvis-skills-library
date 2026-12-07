@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-09-28",
+  "generated": "2026-12-07",
   "skills": {
     "api-design-principles": {
       "source": "jarvis-skills-library",
@@ -429,6 +429,12 @@
       "path": "skills/ops/finishing-a-development-branch/SKILL.md",
       "upstream": "superpowers:finishing-a-development-branch"
     },
+    "firebase-auth-fcm-ops": {
+      "source": "jarvis-skills-library",
+      "sourceType": "local",
+      "computedHash": "34002e455a8ca4c0fe8877829d4152658b05277edae532edf6137138604ae654",
+      "path": "skills/ops/firebase-auth-fcm-ops/SKILL.md"
+    },
     "flutter-otp-kyc-audit-ops": {
       "source": "jarvis-skills-library",
       "sourceType": "local",
@@ -482,7 +488,7 @@
     "project-bootstrap-ops": {
       "source": "jarvis-skills-library",
       "sourceType": "local",
-      "computedHash": "e978deca20625e0391380141ce165ffd5b1c4a7c22905bc425a0f798d038dab5",
+      "computedHash": "8b6fc659923a033aff66778d120a8010e42babdb368d4fe90c3ea15bba0031cd",
       "path": "skills/ops/project-bootstrap-ops/SKILL.md"
     },
     "scenario-analysis-ops": {
@@ -557,6 +563,12 @@
       "path": "skills/planning/cognitive-doc-design-ops/SKILL.md",
       "upstream": "Gentleman-Programming/gentle-ai:cognitive-doc-design"
     },
+    "crowdfunding-campaign-ops": {
+      "source": "Curso de Will Cotrino (Fundación Conaviro, método Propulsa): v09 (cinco claves) y v03 como contraste; más investigación documental del 19-10-2026. Ver docs/CONAVIRO_NON_REFUNDABLE_FUNDS_INTEGRATION.md y docs/FUNDING_RESEARCH_2026_INTEGRATION.md",
+      "sourceType": "github",
+      "computedHash": "0b4113f54289440a11c2d3346e669dcec00b40d99075a11eaf637d0ea9eb20db",
+      "path": "skills/planning/crowdfunding-campaign-ops/SKILL.md"
+    },
     "executing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
@@ -611,6 +623,30 @@
       "sourceType": "local",
       "computedHash": "531d61cc339c127bfcb4594b0f12b85c52bcc16c89b6b64737ad74dfb58a0015",
       "path": "skills/planning/founder-pitch-deck-builder/SKILL.md"
+    },
+    "funding-alliances-ops": {
+      "source": "Curso de Will Cotrino (Fundación Conaviro, método Propulsa): v07 y reglas de v02, v03, v04, v06. Ver docs/CONAVIRO_NON_REFUNDABLE_FUNDS_INTEGRATION.md. La exigencia de que las bases admitan a la entidad presentadora se contrasta con la compuerta de elegibilidad de non-refundable-funds-ops",
+      "sourceType": "github",
+      "computedHash": "81934e7014a31f2e02f680829230f0bc3e6c961c2abfc4d2e9a2bb2ee96c816f",
+      "path": "skills/planning/funding-alliances-ops/SKILL.md"
+    },
+    "grant-application-ops": {
+      "source": "Curso de Will Cotrino (Fundación Conaviro, método Propulsa): v02, v06, v10 y reglas puntuales de v03, v05, v07, v09; más investigación documental del 19-10-2026. Ver docs/CONAVIRO_NON_REFUNDABLE_FUNDS_INTEGRATION.md y docs/FUNDING_RESEARCH_2026_INTEGRATION.md",
+      "sourceType": "github",
+      "computedHash": "c1351625db191c72c017b64c889fd4d3c0a59d8ba42cf37410442b3c8bfb3f4a",
+      "path": "skills/planning/grant-application-ops/SKILL.md"
+    },
+    "grant-calls-scout-ops": {
+      "source": "Curso de Will Cotrino (Fundación Conaviro, método Propulsa): v04, v08, v06, v10; más investigación documental del 19-10-2026. Ver docs/CONAVIRO_NON_REFUNDABLE_FUNDS_INTEGRATION.md y docs/FUNDING_RESEARCH_2026_INTEGRATION.md",
+      "sourceType": "github",
+      "computedHash": "29c02205c441fd086c8d7ef84815fbc9a18cffa1cc65c6f5c5915cac47e5b4e5",
+      "path": "skills/planning/grant-calls-scout-ops/SKILL.md"
+    },
+    "non-refundable-funds-ops": {
+      "source": "Curso de Will Cotrino (Fundación Conaviro, método Propulsa), 9 videos; más investigación documental del 19-10-2026. Ver docs/CONAVIRO_NON_REFUNDABLE_FUNDS_INTEGRATION.md y docs/FUNDING_RESEARCH_2026_INTEGRATION.md",
+      "sourceType": "github",
+      "computedHash": "ca66ebfaca18026b9330ac5bff06dafcc5cd98c7d30a50e318c8194d717838cd",
+      "path": "skills/planning/non-refundable-funds-ops/SKILL.md"
     },
     "writing-plans": {
       "source": "obra/superpowers",
