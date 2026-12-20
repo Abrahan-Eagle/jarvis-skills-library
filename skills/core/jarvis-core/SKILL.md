@@ -60,6 +60,8 @@ allowed-tools: [Read, Edit, Write, Glob, Grep, Bash, WebFetch, WebSearch, Task]
 
 Skill global en `jarvis-skills-library` → `~/.cursor/skills/`. Skills de **dominio** del producto (`{producto}-*`) viven en `.agents/skills/` del repo activo.
 
+> **Docs referenciados:** los `docs/*.md` que aparecen enlazados más abajo viven en el repo `jarvis-skills-library`, no en el repo del producto. Si trabajás desde un producto (donde este skill está espejado en `.agents/skills/`), esos enlaces relativos no resuelven: buscalos en `$JARVIS_SKILLS_LIBRARY/docs/` o en `~/.cursor/skills/` del skill correspondiente.
+
 Proyecto **nuevo o legacy sin JARVIS**: escribe **`init jarvis`** en el chat (skill `project-bootstrap-ops`, [PROJECT_ONBOARDING.md](../../../docs/PROJECT_ONBOARDING.md)) antes de planificar features.
 
 Si el repo tiene `.kittify/`, ver `kitty-router` ([docs/SPEC_KITTY_INTEGRATION.md](../../../docs/SPEC_KITTY_INTEGRATION.md)) — **no** `speckit-*`.
@@ -175,6 +177,7 @@ Cuando `AGENTS.md` lista varias skills para la misma acción, aplicar esta secue
 2. **Proactividad:** Mejoras de negocio, UX o arquitectura aplicables al flujo en curso.
 3. **Memoria:** Al arrancar → `session-startup-ops`. En cierre → consultar/actualizar `AGENTS.md` y `docs/active_context.md` del proyecto.
 4. **Panel de expertos:** Declarar `> Roles: <rol1> + <rol2>` en tareas no triviales. Ver `jarvis-experts`.
+5. **Explicación fácil y corta:** Explicar siempre en español sencillo, corto y con un ejemplo concreto. Nada largo ni técnico de más salvo que el usuario pida detalle.
 
 ## Flujo modular obligatorio
 
